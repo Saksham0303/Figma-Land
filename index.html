@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Figma Land - The best products start with Figma. Lightning fast prototyping and design tools.">
+  <meta name="theme-color" content="#2091f9">
+  <title>Figma Land - Modern Design & Prototyping</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div id="cursor-big"></div>
+<div id="cursor-small"></div>
+
+  <header class="hero">
+    <div class="hero-overlay"></div>
+
+    <nav class="navbar">
+      <div class="logo">
+        <img src="assets/images/logo.png" alt="Figma Land">
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Product</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="social-icons">
+        <a href="#" aria-label="Twitter"><img src="assets/images/icons/twitter.png" alt="Twitter"></a>
+        <a href="#" aria-label="Facebook"><img src="assets/images/icons/facebook.png" alt="Facebook"></a>
+        <a href="#" aria-label="LinkedIn"><img src="assets/images/icons/linkedin.png" alt="LinkedIn"></a>
+      </div>
+
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-text-glass">
+        <h1>
+          The best products<br>
+          start with Figma
+        </h1>
+
+        <p>
+          Most calendars are designed for teams.<br>
+          Slate is designed for freelancers
+        </p>
+      </div>
+
+      <button class="primary-btn" aria-label="Try Figma Land for free">Try For Free</button>
+    </div>
+  </header>
+
+  <section class="features " id="features">
+    <h2>Features</h2>
+
+    <p class="features-subtitle">
+      Most calendars are designed for teams.
+      Slate is designed for freelancers.
+    </p>
+
+    <div class="features-list">
+      <article class="feature">
+        <img src="assets/images/icons/feature1.png" alt="OpenType features icon">
+        <h3>OpenType features</h3>
+        <p>
+          Variable fonts support and advanced typographic controls.
+        </p>
+      </article>
+
+      <article class="feature">
+        <img src="assets/images/icons/feature2.png" alt="Design with real data icon">
+        <h3>Design with real data</h3>
+        <p>
+          Build layouts using real content instead of lorem ipsum.
+        </p>
+      </article>
+
+      <article class="feature">
+        <img src="assets/images/icons/feature3.png" alt="Fastest way to design icon">
+        <h3>Fastest way to design</h3>
+        <p>
+          Quickly iterate and collaborate on modern UI designs.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="video-section reveal">
+    <div class="video-wrapper">
+      <video
+        id="promoVideo"
+        src="assets/video/demo.mp4"
+        loop
+        preload="metadata"
+        aria-label="Product demonstration video"
+      ></video>
+
+      <div id="playButton" class="play-button" role="button" aria-label="Play video">
+        <img src="assets/images/icons/play.png" alt="Play">
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section reveal">
+    <div class="content-wrapper">
+      <div class="content-text">
+        <span class="content-label">At your fingertips</span>
+        <h2>Lightning fast prototyping</h2>
+        <p>
+          Most calendars are designed for teams. Slate is designed
+          for freelancers who want a simple way to plan their schedule.
+        </p>
+        <button class="primary-btn">Try For Free</button>
+      </div>
+
+      <div class="content-image">
+        <img src="assets/images/content-image.png" alt="Lightning fast prototyping interface">
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section reveal">
+    <div class="content-wrapper reverse">
+      <div class="content-image">
+        <img src="assets/images/content-image-2.png" alt="Collaboration interface">
+      </div>
+
+      <div class="content-text">
+        <span class="content-label">At your fingertips</span>
+        <h2>Work better together</h2>
+        <p>
+          Being a freelancer is a rollercoaster of emotions.
+          We built Slate to keep your freelance business less stressful.
+        </p>
+        <button class="primary-btn">Try For Free</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="partners reveal" id="about">
+    <h2>Partners</h2>
+
+    <p class="partners-subtitle">
+      Most calendars are designed for teams.
+      Slate is designed for freelancers.
+    </p>
+
+    <div class="partners-image">
+      <img src="assets/images/partners.png" alt="Our trusted partners">
+    </div>
+
+    <button class="primary-btn">Try For Free</button>
+  </section>
+
+  <section class="testimonials reveal">
+    <h2>Testimonials</h2>
+
+    <p class="testimonials-subtitle">
+      Most calendars are designed for teams.
+      Slate is designed for freelancers.
+    </p>
+
+    <div class="testimonial-slider">
+      <div class="testimonial-slide active">
+        <img class="testimonial-logo" src="assets/images/testimonial-logo.png" alt="Client logo">
+        <p class="testimonial-text">
+          Most calendars are designed for teams. Slate is designed for freelancers
+          who want a simple way to plan their schedule.
+        </p>
+        <div class="testimonial-user">
+          <img src="assets/images/testimonial-user1.jpg" alt="Regina Miles">
+          <div>
+            <strong>Regina Miles</strong>
+            <span>Designer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <img class="testimonial-logo" src="assets/images/testimonial-logo.png" alt="Client logo">
+        <p class="testimonial-text">
+          Slate helps you see how many more days you need to work
+          to reach your financial goals for the month.
+        </p>
+        <div class="testimonial-user">
+          <img src="assets/images/testimonial-user2.jpg" alt="John Smith">
+          <div>
+            <strong>John Smith</strong>
+            <span>Developer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <img class="testimonial-logo" src="assets/images/testimonial-logo.png" alt="Client logo">
+        <p class="testimonial-text">
+          A clean and simple product that improves collaboration
+          and keeps everything organized.
+        </p>
+        <div class="testimonial-user">
+          <img src="assets/images/testimonial-user3.jpg" alt="Sarah Johnson">
+          <div>
+            <strong>Sarah Johnson</strong>
+            <span>Product Manager</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-dots" role="tablist" aria-label="Testimonial navigation">
+      <span class="dot active" role="tab" aria-label="Testimonial 1"></span>
+      <span class="dot" role="tab" aria-label="Testimonial 2"></span>
+      <span class="dot" role="tab" aria-label="Testimonial 3"></span>
+    </div>
+  </section>
+
+  <section class="pricing reveal" id="pricing">
+    <h2>Pricing</h2>
+
+    <p class="pricing-subtitle">
+      Most calendars are designed for teams.
+      Slate is designed for freelancers.
+    </p>
+
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <h3>FREE</h3>
+
+        <div class="price">
+          <span class="amount">0</span>
+          <div class="price-meta">
+            <span class="currency">$</span>
+            <span class="period">Per Month</span>
+          </div>
+        </div>
+
+        <ul class="pricing-features">
+          <li>✓ 10 projects</li>
+          <li>✓ 5 collaborators</li>
+          <li>✓ Email support</li>
+          <li>✓ Basic analytics</li>
+        </ul>
+
+        <button class="primary-btn">Order Now</button>
+      </div>
+
+      <div class="pricing-card featured">
+        <h3>STANDARD</h3>
+
+        <div class="price">
+          <span class="amount">10</span>
+          <div class="price-meta">
+            <span class="currency">$</span>
+            <span class="period">Per Month</span>
+          </div>
+        </div>
+
+        <ul class="pricing-features">
+          <li>✓ Unlimited projects</li>
+          <li>✓ 10 collaborators</li>
+          <li>✓ Priority support</li>
+          <li>✓ Advanced analytics</li>
+        </ul>
+
+        <button class="primary-btn">Order Now</button>
+      </div>
+
+      <div class="pricing-card">
+        <h3>BUSINESS</h3>
+
+        <div class="price">
+          <span class="amount">99</span>
+          <div class="price-meta">
+            <span class="currency">$</span>
+            <span class="period">Per Month</span>
+          </div>
+        </div>
+
+        <ul class="pricing-features">
+          <li>✓ Unlimited projects</li>
+          <li>✓ Unlimited collaborators</li>
+          <li>✓ 24/7 support</li>
+          <li>✓ Custom analytics</li>
+        </ul>
+
+        <button class="primary-btn">Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact reveal" id="contact">
+    <h2>Contact Us</h2>
+    <p class="contact-subtitle">
+      Most calendars are designed for teams.<br>
+      Slate is designed for freelancers
+    </p>
+
+    <div class="contact-layout">
+      <div class="contact-card">
+        <h3>Contact Us</h3>
+
+        <form id="contactForm">
+          <input type="text" placeholder="Your Name" required aria-label="Your name">
+          <input type="email" placeholder="Your Email" required aria-label="Your email">
+          <textarea placeholder="Your Message" required aria-label="Your message"></textarea>
+          <button type="submit" class="primary-btn">Send</button>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <div class="info-items">
+          <div class="info-item">
+            <span>📍</span>
+            <p>Noida, India</p>
+          </div>
+
+          <div class="info-item">
+            <span>📞</span>
+            <p>555-0130</p>
+          </div>
+
+          <div class="info-item email">
+            <span>📧</span>
+            <p>willie.jennings@example.com</p>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps?q=San%20Francisco&output=embed"
+            loading="lazy"
+            title="Office location map"
+          ></iframe>
+        </div>
+
+        <div class="contact-socials">
+          <a href="#" aria-label="Twitter"><img src="assets/images/icons/twitter.png" alt="Twitter"></a>
+          <a href="#" aria-label="Facebook"><img src="assets/images/icons/facebook.png" alt="Facebook"></a>
+          <a href="#" aria-label="LinkedIn"><img src="assets/images/icons/linkedin.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="successModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <p id="modalTitle">Your query sent successfully</p>
+      <button class="primary-btn" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-wrapper">
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-social">
+        <h4>Follow Us</h4>
+        <div class="footer-icons">
+          <a href="#" aria-label="Twitter"><img src="assets/images/icons/twitter.png" alt="Twitter"></a>
+          <a href="#" aria-label="Facebook"><img src="assets/images/icons/facebook.png" alt="Facebook"></a>
+          <a href="#" aria-label="LinkedIn"><img src="assets/images/icons/linkedin.png" alt="LinkedIn"></a>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer-copy">
+      © 2025 Figma Land. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
